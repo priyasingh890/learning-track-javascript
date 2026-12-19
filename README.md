@@ -44,3 +44,22 @@ JavaScript – to make the page interactive
 MongoDB – the database where we store the data
 Node.js – to write code that interacts with the database
 React – to build complex user interfaces
+
+
+What is a javscript ?.
+
+JavaScript is a programming language used to make websites interactive and dynamic. It allows us to handle user interactions, validate forms, update content, and add different functionalities to websites.
+JavaScript can be used for both frontend and backend development. On the frontend, it runs in the browser, and on the backend, we can use Node.js.
+HTML, CSS, and JavaScript work together to create interactive and functional websites.
+
+What can in-browser JavaScript do?
+
+Modern JavaScript is a “safe” programming language. It does not provide low-level access to memory or the CPU, because it was initially created for browsers which do not require it.
+JavaScript’s capabilities greatly depend on the environment it’s running in. For instance, Node.js supports functions that allow JavaScript to read/write arbitrary files, perform network requests, etc.
+In-browser JavaScript can do everything related to webpage manipulation, interaction with the user, and the webserver.
+For instance, in-browser JavaScript is able to:
+Add new HTML to the page, change the existing content, modify styles.
+React to user actions, run on mouse clicks, pointer movements, key presses.
+Send requests over the network to remote servers, download and upload files (so-called AJAX and COMET technologies).
+Get and set cookies, ask questions to the visitor, show messages.
+Remember the data on the client-side (“local storage”).
